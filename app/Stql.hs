@@ -5,5 +5,9 @@ yaq1n0
 Patrycja Wanat
 -}
 
+module Main where
+
+import Data.RDF
+
 main :: IO ()
 main = putStrLn "Hello, World!"
